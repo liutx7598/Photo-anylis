@@ -1,0 +1,8 @@
+.ocr_tmp/
+.xlsx_inspect/
+exports/
+reports/
+temp/
+temp_*.jpg
+temp_*.png
+data/import-session.json

@@ -1,0 +1,196 @@
+{
+  "electricityPrice": 0.501,
+  "reasonableMonthlyIncreaseLimit": 50000,
+  "templateFileName": "2026年楼宇电费均摊统计-例.xlsx",
+  "meterImportOrderHints": [
+    "教学楼",
+    "航海楼",
+    "轮机楼",
+    "图文信息中心"
+  ],
+  "meters": [
+    {
+      "id": "G1-ALG",
+      "sheetRow": 2,
+      "building": "教学楼",
+      "label": "G-1#号楼1#进线3#ALG"
+    },
+    {
+      "id": "G1-APG",
+      "sheetRow": 3,
+      "building": "教学楼",
+      "label": "G-1#号楼2#进线3#APG"
+    },
+    {
+      "id": "G1-PKT",
+      "sheetRow": 4,
+      "building": "教学楼",
+      "label": "G-1#号楼3#进线3#PKT"
+    },
+    {
+      "id": "A1-ALG",
+      "sheetRow": 5,
+      "building": "航海楼",
+      "label": "A-1#号楼1#进线2#ALG"
+    },
+    {
+      "id": "A1-APG",
+      "sheetRow": 6,
+      "building": "航海楼",
+      "label": "A-1#号楼2#进线2#APG"
+    },
+    {
+      "id": "A1-APKT1",
+      "sheetRow": 7,
+      "building": "航海楼",
+      "label": "A-1#号楼3#进线2#APKT1"
+    },
+    {
+      "id": "A1-APKT2",
+      "sheetRow": 8,
+      "building": "航海楼",
+      "label": "A-1#号楼4#进线2#APKT2"
+    },
+    {
+      "id": "A2-ALG",
+      "sheetRow": 9,
+      "building": "轮机楼",
+      "label": "A-2#号楼1#进线1#ALG"
+    },
+    {
+      "id": "A2-APG",
+      "sheetRow": 10,
+      "building": "轮机楼",
+      "label": "A-2#号楼2#进线1#APG"
+    },
+    {
+      "id": "A2-APKT",
+      "sheetRow": 11,
+      "building": "轮机楼",
+      "label": "A-2#号楼3#进线3#APKT"
+    },
+    {
+      "id": "F1-AN1",
+      "sheetRow": 12,
+      "building": "图文信息中心",
+      "label": "F-1#楼1#进线F1-AN1照明"
+    },
+    {
+      "id": "F1-AN2",
+      "sheetRow": 13,
+      "building": "图文信息中心",
+      "label": "F-1#楼2#进线F1-AN2动力"
+    },
+    {
+      "id": "F1-AN3",
+      "sheetRow": 14,
+      "building": "图文信息中心",
+      "label": "F-1#楼3#进线F1-AN3动力"
+    },
+    {
+      "id": "F1-AN4",
+      "sheetRow": 15,
+      "building": "图文信息中心",
+      "label": "F-1#楼4#进线F1-AN4动力"
+    },
+    {
+      "id": "F1-AN5",
+      "sheetRow": 16,
+      "building": "图文信息中心",
+      "label": "F-1#楼5#进线F1-AN5动力"
+    },
+    {
+      "id": "F1-AN6",
+      "sheetRow": 17,
+      "building": "图文信息中心",
+      "label": "F-1#楼6#进线F1-AN6动力"
+    }
+  ],
+  "buildingAllocations": [
+    {
+      "building": "航海楼",
+      "rows": [
+        {
+          "division": "企管",
+          "name": "教室",
+          "area": 450
+        },
+        {
+          "division": "职培",
+          "name": "教室",
+          "area": 1744
+        },
+        {
+          "division": "职培",
+          "name": "实训室",
+          "area": 1977.82
+        },
+        {
+          "division": "职教",
+          "name": "实训室",
+          "area": 2157.99
+        }
+      ]
+    },
+    {
+      "building": "轮机楼",
+      "rows": [
+        {
+          "division": "职培",
+          "name": "教室",
+          "area": 685
+        },
+        {
+          "division": "职培",
+          "name": "实训室",
+          "area": 653.33
+        },
+        {
+          "division": "职教",
+          "name": "教室",
+          "area": 1475
+        },
+        {
+          "division": "职教",
+          "name": "实训室",
+          "area": 2622.51
+        }
+      ]
+    },
+    {
+      "building": "教学楼",
+      "rows": [
+        {
+          "division": "企管",
+          "name": "教室",
+          "area": 521
+        },
+        {
+          "division": "职教",
+          "name": "教室",
+          "area": 2059
+        },
+        {
+          "division": "职教",
+          "name": "实训室",
+          "area": 1111.37
+        },
+        {
+          "division": "职培",
+          "name": "实训室",
+          "area": 535.42
+        }
+      ]
+    },
+    {
+      "building": "图文信息中心",
+      "rows": [
+        {
+          "division": "人才院",
+          "name": "图文信息中心",
+          "area": 1
+        }
+      ]
+    }
+  ]
+}
